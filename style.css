@@ -1057,14 +1057,25 @@ footer {
 }
 
 @media (max-width: 768px) {
-    .nav-links, .contact-header { display: none; }
-    .mobile-menu-btn { display: block; }
+    .nav-links, .contact-header, .nav-actions .btn-red { display: none; }
+    .mobile-menu-btn { display: block; padding-left: 10px; }
+    
+    .new-brand-logo { transform: scale(0.75); transform-origin: left center; }
+    
+    .hero h1 { font-size: 2.2rem; }
+    .fs-info h2 { font-size: 2.5rem; }
     
     .trial-form { flex-direction: column; }
     
-    .section-header h2 { font-size: 2rem; }
+    .section-header h2 { font-size: 1.8rem; }
     
     .footer-container { flex-direction: column; align-items: center; text-align: center; }
+}
+
+@media (max-width: 480px) {
+    .new-brand-logo { transform: scale(0.65); }
+    .hero h1 { font-size: 1.8rem; }
+    .fs-info h2 { font-size: 2.2rem; }
 }
 
 /* Mobile Menu Active State */
